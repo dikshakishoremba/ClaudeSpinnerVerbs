@@ -16,7 +16,7 @@ Since Claude Code v2.1.23 you can replace them, or add your own, through the `sp
 
 ## This is how I customized and added my own spinner verbs.
 
-
+<<Need to add the screenshots >>
 
 ## Why do they exist? (the product thinking)
 
