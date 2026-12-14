@@ -63,8 +63,8 @@ Where your setting works and where it doesn't
 ### Option 1: install script (macOS / Linux)
 
 ```bash
-git clone ['https://github.com/dikshakishoremba/claude-spinner-verbs-pm-edition.git'](https://github.com/dikshakishoremba/ClaudeSpinnerVerbs.git)
-cd claude-spinner-verbs-pm-edition
+git clone https://github.com/dikshakishoremba/ClaudeSpinnerVerbs.git
+cd ClaudeSpinnerVerbs
 chmod +x install.sh
 ./install.sh
 ```
