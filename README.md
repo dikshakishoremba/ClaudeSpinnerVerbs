@@ -14,6 +14,10 @@ When Claude Code is working on your request, it shows a short, playful word next
 
 Since Claude Code v2.1.23 you can replace them, or add your own, through the `spinnerVerbs` setting in `settings.json`.
 
+## This is how I customized and added my own spinner verbs.
+
+
+
 ## Why do they exist? (the product thinking)
 
 A loading state is the least glamorous screen in any product. It's also one users see hundreds of times a day. Spinner verbs do a few jobs at once:
