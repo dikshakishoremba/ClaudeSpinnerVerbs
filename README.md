@@ -51,9 +51,9 @@ You can only change spinner verbs in Claude Code, and it works most reliably whe
 
 Where your setting works and where it doesn't
 
-1. Claude Code in a terminal: works. This is where it was designed to work. You can replace the little status words that flash while it's working ("Cerebrating…", "Percolating…") with your own list. alexandrasamuel
-2. The Code tab in the desktop app: has been unreliable. Users reported that the desktop app ignores it and shows hardcoded loading text ("Thinking...", "Computing...") instead. A later report said that after the April 2026 redesign, the new thinking indicator shows generic progress text ("still thinking", "thinking more", "almost done thinking") and does not read the spinnerVerbs setting. Both reports are marked closed, but I couldn't confirm that the desktop app supports the setting now. Test it yourself before you say so publicly. claudeissues claudeissues
-3. The VS Code extension: uses its own setting. It ignored the file version at one point. One user found that for Claude Code VSCode extension it works by adding it to your user settings (JSON) instead. claudeissues
+1. Claude Code in a terminal: works. This is where it was designed to work. You can replace the little status words that flash while it's working ("Cerebrating…", "Percolating…") with your own list.
+2. The Code tab in the desktop app: has been unreliable. Users reported that the desktop app ignores it and shows hardcoded loading text ("Thinking...", "Computing...") instead. A later report said that after the April 2026 redesign, the new thinking indicator shows generic progress text ("still thinking", "thinking more", "almost done thinking") and does not read the spinnerVerbs setting. Both reports are marked closed, but I couldn't confirm that the desktop app supports the setting now. Test it yourself before you say so publicly
+3. The VS Code extension: uses its own setting. It ignored the file version at one point. One user found that for Claude Code VSCode extension it works by adding it to your user settings (JSON) instead
 4. Regular Claude chats (web, app, mobile): no option to change them.
 
 ## Installation
